@@ -1,0 +1,7 @@
+{
+  "algorithm": "AES-256-GCM",
+  "iterations": 100000,
+  "salt": "ykPxKNcPN3aEQh5T/6wNtw==",
+  "iv": "IjGUQYgi5VTLFegu",
+  "ciphertext": "xuev+Jl7Xaf8DMPr36oRte6Mphyrh8wHBsA5/6G8+K4wxKIi1vxMo0qYrM2a3K5/5JDOSVS2+ywpadJjRtMZo0QKtOQ5u7o8I/HoPeybidPYbu7Rc2vQNYXlfeVK2zInXwTHqWx6C54dAxWU9q2GCjYaC8klNIgRtvlieNFhicZFF8SpYmzNL2m7QHRK4TasqJnhr6cU2n8zSiHnwXfEKf913v8K0AkBDPMfb8dzHVYET/pc0I3V"
+}
